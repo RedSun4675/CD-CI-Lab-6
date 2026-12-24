@@ -1,0 +1,6 @@
+__pycache__
+.git
+.pytest_cache
+.github
+
+docker images
